@@ -1,5 +1,5 @@
 {
-  "name" : "pmd7",
+  "name" : "pmd-7",
   "version" : "7.27.0",
   "patterns" : [ {
     "patternId" : "category_apex_bestpractices_ApexAssertionsShouldIncludeMessage",
