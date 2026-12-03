@@ -1,6 +1,6 @@
 {
   "name" : "pmd7",
-  "version" : "7.9.0",
+  "version" : "7.27.0",
   "patterns" : [ {
     "patternId" : "category_apex_bestpractices_ApexAssertionsShouldIncludeMessage",
     "level" : "Warning",
@@ -31,6 +31,13 @@
     "enabled" : false
   }, {
     "patternId" : "category_apex_bestpractices_ApexUnitTestShouldNotUseSeeAllDataTrue",
+    "level" : "Warning",
+    "category" : "CodeStyle",
+    "parameters" : [ ],
+    "languages" : [ "Apex" ],
+    "enabled" : false
+  }, {
+    "patternId" : "category_apex_bestpractices_AvoidFutureAnnotation",
     "level" : "Warning",
     "category" : "CodeStyle",
     "parameters" : [ ],
@@ -70,6 +77,13 @@
   }, {
     "patternId" : "category_apex_bestpractices_UnusedLocalVariable",
     "level" : "Warning",
+    "category" : "CodeStyle",
+    "parameters" : [ ],
+    "languages" : [ "Apex" ],
+    "enabled" : false
+  }, {
+    "patternId" : "category_apex_codestyle_AnnotationsNamingConventions",
+    "level" : "Info",
     "category" : "CodeStyle",
     "parameters" : [ ],
     "languages" : [ "Apex" ],
@@ -165,6 +179,13 @@
     "languages" : [ "Apex" ],
     "enabled" : false
   }, {
+    "patternId" : "category_apex_design_AvoidBooleanMethodParameters",
+    "level" : "Warning",
+    "category" : "ErrorProne",
+    "parameters" : [ ],
+    "languages" : [ "Apex" ],
+    "enabled" : false
+  }, {
     "patternId" : "category_apex_design_AvoidDeeplyNestedIfStmts",
     "level" : "Warning",
     "category" : "ErrorProne",
@@ -186,13 +207,6 @@
     "languages" : [ "Apex" ],
     "enabled" : false
   }, {
-    "patternId" : "category_apex_design_ExcessiveClassLength",
-    "level" : "Warning",
-    "category" : "ErrorProne",
-    "parameters" : [ ],
-    "languages" : [ "Apex" ],
-    "enabled" : true
-  }, {
     "patternId" : "category_apex_design_ExcessiveParameterList",
     "level" : "Warning",
     "category" : "ErrorProne",
@@ -207,21 +221,7 @@
     "languages" : [ "Apex" ],
     "enabled" : true
   }, {
-    "patternId" : "category_apex_design_NcssConstructorCount",
-    "level" : "Warning",
-    "category" : "ErrorProne",
-    "parameters" : [ ],
-    "languages" : [ "Apex" ],
-    "enabled" : false
-  }, {
-    "patternId" : "category_apex_design_NcssMethodCount",
-    "level" : "Warning",
-    "category" : "ErrorProne",
-    "parameters" : [ ],
-    "languages" : [ "Apex" ],
-    "enabled" : false
-  }, {
-    "patternId" : "category_apex_design_NcssTypeCount",
+    "patternId" : "category_apex_design_NcssCount",
     "level" : "Warning",
     "category" : "ErrorProne",
     "parameters" : [ ],
@@ -277,7 +277,21 @@
     "languages" : [ "Apex" ],
     "enabled" : false
   }, {
+    "patternId" : "category_apex_errorprone_AvoidInterfaceAsMapKey",
+    "level" : "Warning",
+    "category" : "ErrorProne",
+    "parameters" : [ ],
+    "languages" : [ "Apex" ],
+    "enabled" : false
+  }, {
     "patternId" : "category_apex_errorprone_AvoidNonExistentAnnotations",
+    "level" : "Warning",
+    "category" : "ErrorProne",
+    "parameters" : [ ],
+    "languages" : [ "Apex" ],
+    "enabled" : false
+  }, {
+    "patternId" : "category_apex_errorprone_AvoidStatefulDatabaseResult",
     "level" : "Warning",
     "category" : "ErrorProne",
     "parameters" : [ ],
@@ -338,6 +352,13 @@
     "languages" : [ "Apex" ],
     "enabled" : false
   }, {
+    "patternId" : "category_apex_errorprone_InvocableClassNoArgConstructor",
+    "level" : "Warning",
+    "category" : "ErrorProne",
+    "parameters" : [ ],
+    "languages" : [ "Apex" ],
+    "enabled" : false
+  }, {
     "patternId" : "category_apex_errorprone_MethodWithSameNameAsEnclosingClass",
     "level" : "Warning",
     "category" : "ErrorProne",
@@ -353,6 +374,13 @@
     "enabled" : false
   }, {
     "patternId" : "category_apex_errorprone_TestMethodsMustBeInTestClasses",
+    "level" : "Warning",
+    "category" : "ErrorProne",
+    "parameters" : [ ],
+    "languages" : [ "Apex" ],
+    "enabled" : false
+  }, {
+    "patternId" : "category_apex_errorprone_TypeShadowsBuiltInNamespace",
     "level" : "Warning",
     "category" : "ErrorProne",
     "parameters" : [ ],
@@ -401,6 +429,7 @@
     "level" : "Error",
     "category" : "Security",
     "subcategory" : "Cryptography",
+    "scanType" : "SAST",
     "parameters" : [ ],
     "languages" : [ "Apex" ],
     "enabled" : true
@@ -409,6 +438,7 @@
     "level" : "Error",
     "category" : "Security",
     "subcategory" : "Auth",
+    "scanType" : "SAST",
     "parameters" : [ ],
     "languages" : [ "Apex" ],
     "enabled" : true
@@ -417,6 +447,7 @@
     "level" : "Error",
     "category" : "Security",
     "subcategory" : "InsecureModulesLibraries",
+    "scanType" : "SAST",
     "parameters" : [ ],
     "languages" : [ "Apex" ],
     "enabled" : true
@@ -425,6 +456,7 @@
     "level" : "Error",
     "category" : "Security",
     "subcategory" : "Routes",
+    "scanType" : "SAST",
     "parameters" : [ ],
     "languages" : [ "Apex" ],
     "enabled" : true
@@ -433,6 +465,7 @@
     "level" : "Error",
     "category" : "Security",
     "subcategory" : "Routes",
+    "scanType" : "SAST",
     "parameters" : [ ],
     "languages" : [ "Apex" ],
     "enabled" : true
@@ -441,6 +474,7 @@
     "level" : "Error",
     "category" : "Security",
     "subcategory" : "SQLInjection",
+    "scanType" : "SAST",
     "parameters" : [ ],
     "languages" : [ "Apex" ],
     "enabled" : true
@@ -449,6 +483,7 @@
     "level" : "Error",
     "category" : "Security",
     "subcategory" : "InsecureModulesLibraries",
+    "scanType" : "SAST",
     "parameters" : [ ],
     "languages" : [ "Apex" ],
     "enabled" : true
@@ -457,6 +492,7 @@
     "level" : "Error",
     "category" : "Security",
     "subcategory" : "Auth",
+    "scanType" : "SAST",
     "parameters" : [ ],
     "languages" : [ "Apex" ],
     "enabled" : true
@@ -465,6 +501,7 @@
     "level" : "Error",
     "category" : "Security",
     "subcategory" : "XSS",
+    "scanType" : "SAST",
     "parameters" : [ ],
     "languages" : [ "Apex" ],
     "enabled" : true
@@ -473,6 +510,7 @@
     "level" : "Error",
     "category" : "Security",
     "subcategory" : "XSS",
+    "scanType" : "SAST",
     "parameters" : [ ],
     "languages" : [ "Apex" ],
     "enabled" : true
@@ -655,6 +693,13 @@
     "languages" : [ "Java" ],
     "enabled" : false
   }, {
+    "patternId" : "category_java_bestpractices_AssertStatementInTest",
+    "level" : "Warning",
+    "category" : "CodeStyle",
+    "parameters" : [ ],
+    "languages" : [ "Java" ],
+    "enabled" : false
+  }, {
     "patternId" : "category_java_bestpractices_AvoidMessageDigestField",
     "level" : "Warning",
     "category" : "CodeStyle",
@@ -735,6 +780,20 @@
     "languages" : [ "Java" ],
     "enabled" : false
   }, {
+    "patternId" : "category_java_bestpractices_EnumComparison",
+    "level" : "Warning",
+    "category" : "CodeStyle",
+    "parameters" : [ ],
+    "languages" : [ "Java" ],
+    "enabled" : false
+  }, {
+    "patternId" : "category_java_bestpractices_ExhaustiveSwitchHasDefault",
+    "level" : "Warning",
+    "category" : "CodeStyle",
+    "parameters" : [ ],
+    "languages" : [ "Java" ],
+    "enabled" : false
+  }, {
     "patternId" : "category_java_bestpractices_ForLoopCanBeForeach",
     "level" : "Warning",
     "category" : "CodeStyle",
@@ -759,6 +818,13 @@
     "languages" : [ "Java" ],
     "enabled" : false
   }, {
+    "patternId" : "category_java_bestpractices_ImplicitFunctionalInterface",
+    "level" : "Warning",
+    "category" : "CodeStyle",
+    "parameters" : [ ],
+    "languages" : [ "Java" ],
+    "enabled" : false
+  }, {
     "patternId" : "category_java_bestpractices_JUnit4SuitesShouldUseSuiteAnnotation",
     "level" : "Warning",
     "category" : "CodeStyle",
@@ -766,7 +832,7 @@
     "languages" : [ "Java" ],
     "enabled" : false
   }, {
-    "patternId" : "category_java_bestpractices_JUnit5TestShouldBePackagePrivate",
+    "patternId" : "category_java_bestpractices_JUnitJupiterTestShouldBePackagePrivate",
     "level" : "Warning",
     "category" : "CodeStyle",
     "parameters" : [ ],
@@ -777,6 +843,16 @@
     "level" : "Warning",
     "category" : "CodeStyle",
     "parameters" : [ ],
+    "languages" : [ "Java" ],
+    "enabled" : false
+  }, {
+    "patternId" : "category_java_bestpractices_LabeledStatement",
+    "level" : "Warning",
+    "category" : "CodeStyle",
+    "parameters" : [ {
+      "name" : "allowLoops",
+      "default" : "true"
+    } ],
     "languages" : [ "Java" ],
     "enabled" : false
   }, {
@@ -833,6 +909,13 @@
     "enabled" : false
   }, {
     "patternId" : "category_java_bestpractices_PrimitiveWrapperInstantiation",
+    "level" : "Warning",
+    "category" : "CodeStyle",
+    "parameters" : [ ],
+    "languages" : [ "Java" ],
+    "enabled" : false
+  }, {
+    "patternId" : "category_java_bestpractices_RelianceOnDefaultCharset",
     "level" : "Warning",
     "category" : "CodeStyle",
     "parameters" : [ ],
@@ -926,6 +1009,13 @@
     "languages" : [ "Java" ],
     "enabled" : false
   }, {
+    "patternId" : "category_java_bestpractices_UnnecessaryWarningSuppression",
+    "level" : "Warning",
+    "category" : "CodeStyle",
+    "parameters" : [ ],
+    "languages" : [ "Java" ],
+    "enabled" : false
+  }, {
     "patternId" : "category_java_bestpractices_UnusedAssignment",
     "level" : "Warning",
     "category" : "CodeStyle",
@@ -939,6 +1029,13 @@
     "parameters" : [ ],
     "languages" : [ "Java" ],
     "enabled" : true
+  }, {
+    "patternId" : "category_java_bestpractices_UnusedLabel",
+    "level" : "Warning",
+    "category" : "CodeStyle",
+    "parameters" : [ ],
+    "languages" : [ "Java" ],
+    "enabled" : false
   }, {
     "patternId" : "category_java_bestpractices_UnusedLocalVariable",
     "level" : "Warning",
@@ -1017,20 +1114,6 @@
     "languages" : [ "Java" ],
     "enabled" : false
   }, {
-    "patternId" : "category_java_codestyle_AvoidProtectedFieldInFinalClass",
-    "level" : "Info",
-    "category" : "CodeStyle",
-    "parameters" : [ ],
-    "languages" : [ "Java" ],
-    "enabled" : false
-  }, {
-    "patternId" : "category_java_codestyle_AvoidProtectedMethodInFinalClassNotExtending",
-    "level" : "Info",
-    "category" : "CodeStyle",
-    "parameters" : [ ],
-    "languages" : [ "Java" ],
-    "enabled" : false
-  }, {
     "patternId" : "category_java_codestyle_AvoidUsingNativeCode",
     "level" : "Info",
     "category" : "CodeStyle",
@@ -1044,6 +1127,9 @@
     "parameters" : [ {
       "name" : "checkParameterizedMethods",
       "default" : "false"
+    }, {
+      "name" : "includeWrappedType",
+      "default" : "true"
     } ],
     "languages" : [ "Java" ],
     "enabled" : false
@@ -1181,13 +1267,6 @@
     "languages" : [ "Java" ],
     "enabled" : false
   }, {
-    "patternId" : "category_java_codestyle_GenericsNaming",
-    "level" : "Info",
-    "category" : "CodeStyle",
-    "parameters" : [ ],
-    "languages" : [ "Java" ],
-    "enabled" : true
-  }, {
     "patternId" : "category_java_codestyle_IdenticalCatchBranches",
     "level" : "Info",
     "category" : "CodeStyle",
@@ -1286,6 +1365,13 @@
     "languages" : [ "Java" ],
     "enabled" : true
   }, {
+    "patternId" : "category_java_codestyle_ModifierOrder",
+    "level" : "Info",
+    "category" : "CodeStyle",
+    "parameters" : [ ],
+    "languages" : [ "Java" ],
+    "enabled" : false
+  }, {
     "patternId" : "category_java_codestyle_NoPackage",
     "level" : "Info",
     "category" : "CodeStyle",
@@ -1368,6 +1454,13 @@
     "languages" : [ "Java" ],
     "enabled" : false
   }, {
+    "patternId" : "category_java_codestyle_TypeParameterNamingConventions",
+    "level" : "Info",
+    "category" : "CodeStyle",
+    "parameters" : [ ],
+    "languages" : [ "Java" ],
+    "enabled" : false
+  }, {
     "patternId" : "category_java_codestyle_UnnecessaryAnnotationValueElement",
     "level" : "Info",
     "category" : "CodeStyle",
@@ -1375,6 +1468,13 @@
       "name" : "java7Compatibility",
       "default" : "false"
     } ],
+    "languages" : [ "Java" ],
+    "enabled" : false
+  }, {
+    "patternId" : "category_java_codestyle_UnnecessaryBlock",
+    "level" : "Info",
+    "category" : "CodeStyle",
+    "parameters" : [ ],
     "languages" : [ "Java" ],
     "enabled" : false
   }, {
@@ -1413,7 +1513,7 @@
     "languages" : [ "Java" ],
     "enabled" : false
   }, {
-    "patternId" : "category_java_codestyle_UnnecessaryLocalBeforeReturn",
+    "patternId" : "category_java_codestyle_UnnecessaryInterfaceDeclaration",
     "level" : "Info",
     "category" : "CodeStyle",
     "parameters" : [ ],
@@ -1452,10 +1552,16 @@
     "level" : "Info",
     "category" : "CodeStyle",
     "parameters" : [ {
+      "name" : "allowCasts",
+      "default" : "false"
+    }, {
       "name" : "allowCtors",
       "default" : "false"
     }, {
       "name" : "allowLiterals",
+      "default" : "false"
+    }, {
+      "name" : "allowLoopVariable",
       "default" : "false"
     } ],
     "languages" : [ "Java" ],
@@ -1492,14 +1598,24 @@
     "languages" : [ "Java" ],
     "enabled" : false
   }, {
-    "patternId" : "category_java_design_AbstractClassWithoutAnyMethod",
-    "level" : "Warning",
-    "category" : "ErrorProne",
+    "patternId" : "category_java_codestyle_VariableCanBeInlined",
+    "level" : "Info",
+    "category" : "CodeStyle",
     "parameters" : [ ],
     "languages" : [ "Java" ],
     "enabled" : false
   }, {
-    "patternId" : "category_java_design_AvoidCatchingGenericException",
+    "patternId" : "category_java_codestyle_VariableDeclarationUsageDistance",
+    "level" : "Info",
+    "category" : "CodeStyle",
+    "parameters" : [ {
+      "name" : "maxDistance",
+      "default" : "7"
+    } ],
+    "languages" : [ "Java" ],
+    "enabled" : false
+  }, {
+    "patternId" : "category_java_design_AbstractClassWithoutAnyMethod",
     "level" : "Warning",
     "category" : "ErrorProne",
     "parameters" : [ ],
@@ -1646,6 +1762,13 @@
     "languages" : [ "Java" ],
     "enabled" : false
   }, {
+    "patternId" : "category_java_design_InstantiableUtilityClass",
+    "level" : "Warning",
+    "category" : "ErrorProne",
+    "parameters" : [ ],
+    "languages" : [ "Java" ],
+    "enabled" : false
+  }, {
     "patternId" : "category_java_design_InvalidJavaBean",
     "level" : "Warning",
     "category" : "ErrorProne",
@@ -1689,6 +1812,20 @@
     "enabled" : true
   }, {
     "patternId" : "category_java_design_NcssCount",
+    "level" : "Warning",
+    "category" : "ErrorProne",
+    "parameters" : [ ],
+    "languages" : [ "Java" ],
+    "enabled" : false
+  }, {
+    "patternId" : "category_java_design_ProtectedMemberInFinalClass",
+    "level" : "Warning",
+    "category" : "ErrorProne",
+    "parameters" : [ ],
+    "languages" : [ "Java" ],
+    "enabled" : false
+  }, {
+    "patternId" : "category_java_design_PublicMemberInNonPublicType",
     "level" : "Warning",
     "category" : "ErrorProne",
     "parameters" : [ ],
@@ -1764,20 +1901,6 @@
     "languages" : [ "Java" ],
     "enabled" : false
   }, {
-    "patternId" : "category_java_design_UseObjectForClearerAPI",
-    "level" : "Warning",
-    "category" : "ErrorProne",
-    "parameters" : [ ],
-    "languages" : [ "Java" ],
-    "enabled" : false
-  }, {
-    "patternId" : "category_java_design_UseUtilityClass",
-    "level" : "Warning",
-    "category" : "ErrorProne",
-    "parameters" : [ ],
-    "languages" : [ "Java" ],
-    "enabled" : false
-  }, {
     "patternId" : "category_java_design_UselessOverridingMethod",
     "level" : "Warning",
     "category" : "ErrorProne",
@@ -1806,6 +1929,13 @@
     "languages" : [ "Java" ],
     "enabled" : false
   }, {
+    "patternId" : "category_java_documentation_DanglingJavadoc",
+    "level" : "Info",
+    "category" : "CodeStyle",
+    "parameters" : [ ],
+    "languages" : [ "Java" ],
+    "enabled" : false
+  }, {
     "patternId" : "category_java_documentation_UncommentedEmptyConstructor",
     "level" : "Info",
     "category" : "CodeStyle",
@@ -1822,6 +1952,13 @@
     "parameters" : [ ],
     "languages" : [ "Java" ],
     "enabled" : true
+  }, {
+    "patternId" : "category_java_errorprone_AssertEqualsArgumentOrder",
+    "level" : "Warning",
+    "category" : "ErrorProne",
+    "parameters" : [ ],
+    "languages" : [ "Java" ],
+    "enabled" : false
   }, {
     "patternId" : "category_java_errorprone_AssignmentInOperand",
     "level" : "Warning",
@@ -1865,17 +2002,13 @@
     "languages" : [ "Java" ],
     "enabled" : true
   }, {
-    "patternId" : "category_java_errorprone_AvoidCatchingNPE",
+    "patternId" : "category_java_errorprone_AvoidCatchingGenericException",
     "level" : "Warning",
     "category" : "ErrorProne",
-    "parameters" : [ ],
-    "languages" : [ "Java" ],
-    "enabled" : false
-  }, {
-    "patternId" : "category_java_errorprone_AvoidCatchingThrowable",
-    "level" : "Warning",
-    "category" : "ErrorProne",
-    "parameters" : [ ],
+    "parameters" : [ {
+      "name" : "typesThatShouldNotBeCaught",
+      "default" : "java.lang.NullPointerException,\n                    java.lang.Exception,\n                    java.lang.RuntimeException,\n                    java.lang.Throwable,\n                    java.lang.Error"
+    } ],
     "languages" : [ "Java" ],
     "enabled" : false
   }, {
@@ -1934,13 +2067,6 @@
     "languages" : [ "Java" ],
     "enabled" : false
   }, {
-    "patternId" : "category_java_errorprone_AvoidLosingExceptionInformation",
-    "level" : "Warning",
-    "category" : "ErrorProne",
-    "parameters" : [ ],
-    "languages" : [ "Java" ],
-    "enabled" : false
-  }, {
     "patternId" : "category_java_errorprone_AvoidMultipleUnaryOperators",
     "level" : "Warning",
     "category" : "ErrorProne",
@@ -1976,13 +2102,6 @@
     "languages" : [ "Java" ],
     "enabled" : false
   }, {
-    "patternId" : "category_java_errorprone_CheckSkipResult",
-    "level" : "Warning",
-    "category" : "ErrorProne",
-    "parameters" : [ ],
-    "languages" : [ "Java" ],
-    "enabled" : true
-  }, {
     "patternId" : "category_java_errorprone_ClassCastExceptionWithToArray",
     "level" : "Warning",
     "category" : "ErrorProne",
@@ -2012,6 +2131,13 @@
     "enabled" : false
   }, {
     "patternId" : "category_java_errorprone_CloseResource",
+    "level" : "Warning",
+    "category" : "ErrorProne",
+    "parameters" : [ ],
+    "languages" : [ "Java" ],
+    "enabled" : false
+  }, {
+    "patternId" : "category_java_errorprone_CollectionTypeMismatch",
     "level" : "Warning",
     "category" : "ErrorProne",
     "parameters" : [ ],
@@ -2091,13 +2217,6 @@
     "languages" : [ "Java" ],
     "enabled" : false
   }, {
-    "patternId" : "category_java_errorprone_DontImportSun",
-    "level" : "Warning",
-    "category" : "ErrorProne",
-    "parameters" : [ ],
-    "languages" : [ "Java" ],
-    "enabled" : false
-  }, {
     "patternId" : "category_java_errorprone_DontUseFloatTypeForLoopIndices",
     "level" : "Warning",
     "category" : "ErrorProne",
@@ -2167,6 +2286,13 @@
     "languages" : [ "Java" ],
     "enabled" : false
   }, {
+    "patternId" : "category_java_errorprone_IdenticalConditionalBranches",
+    "level" : "Warning",
+    "category" : "ErrorProne",
+    "parameters" : [ ],
+    "languages" : [ "Java" ],
+    "enabled" : false
+  }, {
     "patternId" : "category_java_errorprone_ImplicitSwitchFallThrough",
     "level" : "Warning",
     "category" : "ErrorProne",
@@ -2182,6 +2308,13 @@
     "enabled" : false
   }, {
     "patternId" : "category_java_errorprone_InvalidLogMessageFormat",
+    "level" : "Warning",
+    "category" : "ErrorProne",
+    "parameters" : [ ],
+    "languages" : [ "Java" ],
+    "enabled" : false
+  }, {
+    "patternId" : "category_java_errorprone_JUnitJupiterTestNoPrivateModifier",
     "level" : "Warning",
     "category" : "ErrorProne",
     "parameters" : [ ],
@@ -2275,6 +2408,13 @@
     "languages" : [ "Java" ],
     "enabled" : false
   }, {
+    "patternId" : "category_java_errorprone_OverrideBothEqualsAndHashCodeOnComparable",
+    "level" : "Warning",
+    "category" : "ErrorProne",
+    "parameters" : [ ],
+    "languages" : [ "Java" ],
+    "enabled" : false
+  }, {
     "patternId" : "category_java_errorprone_OverrideBothEqualsAndHashcode",
     "level" : "Warning",
     "category" : "ErrorProne",
@@ -2302,6 +2442,20 @@
       "name" : "staticLoggerName",
       "default" : "LOG"
     } ],
+    "languages" : [ "Java" ],
+    "enabled" : false
+  }, {
+    "patternId" : "category_java_errorprone_ReplaceJavaUtilCalendar",
+    "level" : "Warning",
+    "category" : "ErrorProne",
+    "parameters" : [ ],
+    "languages" : [ "Java" ],
+    "enabled" : false
+  }, {
+    "patternId" : "category_java_errorprone_ReplaceJavaUtilDate",
+    "level" : "Warning",
+    "category" : "ErrorProne",
+    "parameters" : [ ],
     "languages" : [ "Java" ],
     "enabled" : false
   }, {
@@ -2410,7 +2564,21 @@
     "languages" : [ "Java" ],
     "enabled" : false
   }, {
+    "patternId" : "category_java_errorprone_UnsupportedJdkApiUsage",
+    "level" : "Warning",
+    "category" : "ErrorProne",
+    "parameters" : [ ],
+    "languages" : [ "Java" ],
+    "enabled" : false
+  }, {
     "patternId" : "category_java_errorprone_UnusedNullCheckInEquals",
+    "level" : "Warning",
+    "category" : "ErrorProne",
+    "parameters" : [ ],
+    "languages" : [ "Java" ],
+    "enabled" : false
+  }, {
+    "patternId" : "category_java_errorprone_UnusedReturnValue",
     "level" : "Warning",
     "category" : "ErrorProne",
     "parameters" : [ ],
@@ -2445,12 +2613,12 @@
     "languages" : [ "Java" ],
     "enabled" : false
   }, {
-    "patternId" : "category_java_errorprone_UselessOperationOnImmutable",
+    "patternId" : "category_java_errorprone_WrongTestAnnotation",
     "level" : "Warning",
     "category" : "ErrorProne",
     "parameters" : [ ],
     "languages" : [ "Java" ],
-    "enabled" : true
+    "enabled" : false
   }, {
     "patternId" : "category_java_multithreading_AvoidSynchronizedAtMethodLevel",
     "level" : "Warning",
@@ -2502,6 +2670,13 @@
     "enabled" : false
   }, {
     "patternId" : "category_java_multithreading_NonThreadSafeSingleton",
+    "level" : "Warning",
+    "category" : "ErrorProne",
+    "parameters" : [ ],
+    "languages" : [ "Java" ],
+    "enabled" : false
+  }, {
+    "patternId" : "category_java_multithreading_OverridingThreadRun",
     "level" : "Warning",
     "category" : "ErrorProne",
     "parameters" : [ ],
@@ -2704,6 +2879,7 @@
     "level" : "Error",
     "category" : "Security",
     "subcategory" : "Cryptography",
+    "scanType" : "SAST",
     "parameters" : [ ],
     "languages" : [ "Java" ],
     "enabled" : false
@@ -2712,6 +2888,7 @@
     "level" : "Error",
     "category" : "Security",
     "subcategory" : "Cryptography",
+    "scanType" : "SAST",
     "parameters" : [ ],
     "languages" : [ "Java" ],
     "enabled" : false
@@ -2790,6 +2967,7 @@
     "level" : "Error",
     "category" : "Security",
     "subcategory" : "UnexpectedBehaviour",
+    "scanType" : "SAST",
     "parameters" : [ ],
     "languages" : [ "JSP" ],
     "enabled" : true
@@ -2798,11 +2976,19 @@
     "level" : "Error",
     "category" : "Security",
     "subcategory" : "XSS",
+    "scanType" : "SAST",
     "parameters" : [ ],
     "languages" : [ "JSP" ],
     "enabled" : true
   }, {
     "patternId" : "category_kotlin_bestpractices_FunctionNameTooShort",
+    "level" : "Warning",
+    "category" : "CodeStyle",
+    "parameters" : [ ],
+    "languages" : [ "Kotlin" ],
+    "enabled" : false
+  }, {
+    "patternId" : "category_kotlin_bestpractices_LocalVariableShadowsParameter",
     "level" : "Warning",
     "category" : "CodeStyle",
     "parameters" : [ ],
@@ -2874,42 +3060,7 @@
     "languages" : [ "PLSQL" ],
     "enabled" : false
   }, {
-    "patternId" : "category_plsql_design_ExcessiveMethodLength",
-    "level" : "Warning",
-    "category" : "ErrorProne",
-    "parameters" : [ ],
-    "languages" : [ "PLSQL" ],
-    "enabled" : true
-  }, {
-    "patternId" : "category_plsql_design_ExcessiveObjectLength",
-    "level" : "Warning",
-    "category" : "ErrorProne",
-    "parameters" : [ ],
-    "languages" : [ "PLSQL" ],
-    "enabled" : true
-  }, {
-    "patternId" : "category_plsql_design_ExcessivePackageBodyLength",
-    "level" : "Warning",
-    "category" : "ErrorProne",
-    "parameters" : [ ],
-    "languages" : [ "PLSQL" ],
-    "enabled" : true
-  }, {
-    "patternId" : "category_plsql_design_ExcessivePackageSpecificationLength",
-    "level" : "Warning",
-    "category" : "ErrorProne",
-    "parameters" : [ ],
-    "languages" : [ "PLSQL" ],
-    "enabled" : true
-  }, {
     "patternId" : "category_plsql_design_ExcessiveParameterList",
-    "level" : "Warning",
-    "category" : "ErrorProne",
-    "parameters" : [ ],
-    "languages" : [ "PLSQL" ],
-    "enabled" : true
-  }, {
-    "patternId" : "category_plsql_design_ExcessiveTypeLength",
     "level" : "Warning",
     "category" : "ErrorProne",
     "parameters" : [ ],
@@ -2923,14 +3074,7 @@
     "languages" : [ "PLSQL" ],
     "enabled" : false
   }, {
-    "patternId" : "category_plsql_design_NcssMethodCount",
-    "level" : "Warning",
-    "category" : "ErrorProne",
-    "parameters" : [ ],
-    "languages" : [ "PLSQL" ],
-    "enabled" : false
-  }, {
-    "patternId" : "category_plsql_design_NcssObjectCount",
+    "patternId" : "category_plsql_design_NcssCount",
     "level" : "Warning",
     "category" : "ErrorProne",
     "parameters" : [ ],
@@ -3087,6 +3231,7 @@
     "level" : "Error",
     "category" : "Security",
     "subcategory" : "CSRF",
+    "scanType" : "SAST",
     "parameters" : [ ],
     "languages" : [ "VisualForce" ],
     "enabled" : false
@@ -3095,6 +3240,7 @@
     "level" : "Error",
     "category" : "Security",
     "subcategory" : "XSS",
+    "scanType" : "SAST",
     "parameters" : [ ],
     "languages" : [ "VisualForce" ],
     "enabled" : false
@@ -3103,6 +3249,7 @@
     "level" : "Error",
     "category" : "Security",
     "subcategory" : "XSS",
+    "scanType" : "SAST",
     "parameters" : [ ],
     "languages" : [ "VisualForce" ],
     "enabled" : false
